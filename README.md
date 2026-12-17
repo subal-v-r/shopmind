@@ -1,10 +1,10 @@
-# ShopMind2 v2.0 - Premium SaaS Analytics Dashboard
+# ShopMind - Premium SaaS Analytics Dashboard
 
 ![Status](https://img.shields.io/badge/Status-Production%20Ready-brightgreen) ![Version](https://img.shields.io/badge/Version-2.0.0-blue) ![License](https://img.shields.io/badge/License-Proprietary-red)
 
-## 🎉 What's New
+## Live link: https://shopmind-pink.vercel.app/
 
-ShopMind has been completely reimagined as **ShopMind2** - a premium SaaS-grade behavioral intelligence platform. This upgrade transforms the basic analytics dashboard into a production-ready platform comparable to Stripe Dashboard, Linear.app, and Vercel Analytics.
+ShopMind - a premium SaaS-grade behavioral intelligence platform. This upgrade transforms the basic analytics dashboard into a production-ready platform comparable to Stripe Dashboard, Linear.app, and Vercel Analytics.
 
 ### ✨ Key Improvements
 
